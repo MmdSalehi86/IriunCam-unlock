@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.textfield.TextInputLayout android:id="@+id/passcodeLayout" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginStart="66.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:passwordToggleEnabled="true">
+        <com.google.android.material.textfield.TextInputEditText android:textSize="16.0sp" android:id="@+id/passcodeEdit" android:layout_width="match_parent" android:layout_height="wrap_content" android:selectAllOnFocus="true" android:maxLength="8" android:inputType="numberPassword" android:imeOptions="actionDone|flagNoFullscreen|flagNoExtractUi" />
+    </com.google.android.material.textfield.TextInputLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

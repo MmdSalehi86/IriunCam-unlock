@@ -1,0 +1,85 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="ad_desc">Alternatively you can watch an Ad to earn Pro time. (Currently left %1$dh %2$dmin)</string>
+    <string name="ad_watch">Watch the Ad</string>
+    <string name="app_name">Iriun Webcam</string>
+    <string name="camera">Camera</string>
+    <string name="camera_disabled">Camera disabled.</string>
+    <string name="camera_error">"This device doesn't support Camera2 API."</string>
+    <string name="desc_lock">Lock</string>
+    <string name="description_camera">Camera</string>
+    <string name="description_exposure_comp_slider">Exposure compensation slider</string>
+    <string name="description_exposure_time_slider">Exposure time slider</string>
+    <string name="description_flip">Flip</string>
+    <string name="description_focus_slider">Focus slider</string>
+    <string name="description_iso_slider">ISO slider</string>
+    <string name="description_mic">Microphone</string>
+    <string name="description_torch">Torch</string>
+    <string name="description_wb_slider">WB slider</string>
+    <string name="dim_screen">Dim screen</string>
+    <string name="dim_screen_to_save_power">Dim screen to save power</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="display_orientation">Display orientation</string>
+    <string name="do_not_show">Do not show again</string>
+    <string name="exposure_comp_button">Exposure compensation button</string>
+    <string name="exposure_compensation">Exposure compensation</string>
+    <string name="exposure_time">Exposure time</string>
+    <string name="exposure_time_button">Exposure time button</string>
+    <string name="focus">Focus</string>
+    <string name="focus_button">Focus button</string>
+    <string name="intro0">"Iriun Webcam turns your Android phone into a wireless webcam.
+Install needed software and use your mobile's camera in your PC/Mac as any webcam"</string>
+    <string name="intro1">Installing software for your computer</string>
+    <string name="intro2">Please make sure to download the necessary Iriun Webcam PC software from <b>https://iriun.com</b>
+    </string>
+    <string name="intro3">Using camera</string>
+    <string name="intro4">- Start Iriun Webcam application on your computer. This phone and the computer are connected automatically using local WiFi network</string>
+    <string name="intro5">- Configure Teams, Zoom, OBS or any other camera application to use Iriun Webcam</string>
+    <string name="intro6">USB connection</string>
+    <string name="intro7">"To connect via cable either enable USB debugging or USB tethering in your phone's settings."</string>
+    <string name="iso">ISO</string>
+    <string name="iso_button">ISO button</string>
+    <string name="microphone_boost">Microphone boost</string>
+    <string name="new_version_button">Info button</string>
+    <string name="passcode">Passcode</string>
+    <string name="passcode_not_set">Passcode not set</string>
+    <string name="passcode_pro_requirement">Passcode available in Pro version</string>
+    <string name="permission_request">This application needs permission for camera and audio recording.</string>
+    <string name="permission_request_ext">Go to the Android settings and enable camera and microphone permissions for this app.</string>
+    <string name="prefFreeVersion">Free version in use</string>
+    <string name="prefProVersion">Pro version</string>
+    <string name="pro_button">Pro</string>
+    <string name="pro_buy">Restore/Purchase</string>
+    <string name="pro_desc">"Free version already supports all basic camera functions.
+
+ Pro features:
+ - No watermark
+ - More image controls
+ - Remotely control the camera from PC or Mac
+ - Passcode option to protect the connection
+"</string>
+    <string name="pro_header">Iriun Webcam Pro</string>
+    <string name="pro_later">Maybe Later</string>
+    <string name="pro_price">Get Pro version now for %1$s (One-time payment)</string>
+    <string name="pro_purchase_failed">Purchase failed. error=%1$d</string>
+    <string name="pro_purchase_pending">Purchase pending</string>
+    <string name="pro_try">Try it</string>
+    <string name="settings">Settings</string>
+    <string name="show_grid">Show grid</string>
+    <string name="status_button">Status</string>
+    <string name="status_connect_usb">Connection is made via USB when cable connected</string>
+    <string name="status_enable_usb">To use USB, connect the cable and enable either</string>
+    <string name="status_no_server_0">Please make sure that:</string>
+    <string name="status_no_server_1">- Iriun Webcam is running on your PC or Mac</string>
+    <string name="status_no_server_2">- This phone and the computer are connected to the same WiFi</string>
+    <string name="status_no_wifi">No WiFi found. Please check your network settings.</string>
+    <string name="status_usb_debugging">USB debugging</string>
+    <string name="status_usb_or">or</string>
+    <string name="status_usb_tethering">USB tethering</string>
+    <string name="update_available_body">A new version of Iriun Windows app available at <b>https://iriun.com</b>
+    </string>
+    <string name="update_available_header">Update available</string>
+    <string name="waiting_for_the_connection">Waiting for the connection</string>
+    <string name="white_balance">White Balance</string>
+    <string name="white_balance_button">White balance button</string>
+</resources>

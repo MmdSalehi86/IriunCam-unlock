@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <Preference android:enabled="false" android:title="@string/prefProVersion" android:key="prefProStatus" />
+    <com.iriun.webcam.PasscodePreference android:layout="@layout/passcode" android:title="Passcode" android:key="prefPasscodeKey" />
+    <ListPreference android:entries="@array/orientationArray" android:title="@string/display_orientation" android:key="prefOrientation" android:summary="Auto" android:entryValues="@array/orientationValues" />
+    <ListPreference android:title="@string/camera" android:key="prefCameraIdx" android:summary="Back" />
+    <SwitchPreference android:title="@string/show_grid" android:key="prefGrid" android:defaultValue="false" />
+    <CheckBoxPreference android:title="@string/dim_screen" android:key="prefDimScreen" android:summary="@string/dim_screen_to_save_power" android:defaultValue="false" />
+    <SeekBarPreference android:max="20" android:title="@string/microphone_boost" android:key="prefMicBoost" android:summary="Automatic" android:defaultValue="0" android:contentDescription="@string/microphone_boost" />
+</PreferenceScreen>

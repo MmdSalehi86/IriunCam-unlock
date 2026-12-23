@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <style name="AppTheme" parent="@style/Theme.AppCompat.Light.DarkActionBar">
+        <item name="android:textColor">@color/colorText</item>
+    </style>
+    <style name="CameraTheme" parent="@style/Theme.AppCompat.Light.DarkActionBar" />
+    <style name="NarrowButtonStyle" parent="@style/Widget.AppCompat.Button.Borderless">
+        <item name="android:minWidth">48.0dp</item>
+    </style>
+</resources>
